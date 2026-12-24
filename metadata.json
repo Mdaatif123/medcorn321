@@ -1,0 +1,6 @@
+{
+  "name": "MedRecon AI",
+  "description": "AI-powered pharmaceutical medication reconciliation workstation for comparing admission, transfer, and discharge medication lists with 3D molecular exploration, live PubChem/OpenFDA/RxNorm integration, and pharmacokinetic simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
